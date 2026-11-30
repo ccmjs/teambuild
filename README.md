@@ -1,4 +1,4 @@
-# Teambuild
+# ccmjs Teambuild
 
 A ccmjs v29 component for collaborative team formation, with optional authentication,
 configurable team rules, responsive team cards and safe concurrent updates.
